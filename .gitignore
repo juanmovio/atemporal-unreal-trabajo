@@ -1,0 +1,18 @@
+# Unreal: solo lo que hace falta para abrir el proyecto
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.suo
+*.VC.db
+*.opensdf
+*.sdf
+# Binaries: solo el modulo del editor ya compilado (asi se abre sin compilar)
+Binaries/*
+!Binaries/Win64/
+Binaries/Win64/*
+!Binaries/Win64/UnrealEditor-ATEMPORAL_Entrevista.dll
+!Binaries/Win64/UnrealEditor.modules
+Thumbs.db
+Desktop.ini
